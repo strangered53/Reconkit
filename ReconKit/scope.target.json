@@ -1,0 +1,13 @@
+{
+  "engagement": "Do what do you want.",
+  "authorized": true,
+  "targets": [
+    "itcsinde.edu.mm"
+  ],
+  "ports": [
+    80,
+    443,
+    8080,
+    8443
+  ]
+}
