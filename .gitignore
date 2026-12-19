@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keep engagement-specific targets and generated reports out of Git.
+scope.json
+scope.target*.json
+scope.*.local.json
+reconkit-report.*
+report.*
+results.json

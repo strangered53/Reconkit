@@ -1,0 +1,13 @@
+{
+  "engagement": "Example authorized assessment",
+  "authorized": true,
+  "targets": [
+    "example.org"
+  ],
+  "ports": [
+    80,
+    443,
+    8080,
+    8443
+  ]
+}
