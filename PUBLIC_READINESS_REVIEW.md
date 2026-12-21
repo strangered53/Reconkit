@@ -29,7 +29,7 @@ ReconKit is suitable for a controlled internal pilot against written, explicitly
 - `python reconkit.py --help`: passed.
 - Offline, hash-checked runtime dependency resolution: passed for the active Python 3.14 environment.
 
-Ruff, `pip-audit`, editable package installation, and the live HTTP integration test could not be confirmed in this environment. The configured CI workflow should provide those checks on Python 3.10, 3.12, and 3.14. A live scan was not used as a readiness test because this environment cannot resolve the previously scoped host.
+Ruff, `pip-audit`, editable package installation, and the live HTTP integration test could not be confirmed in this environment. The configured CI workflow should provide those checks on Python 3.11, 3.12, and 3.14. A live scan was not used as a readiness test because this environment cannot resolve the previously scoped host.
 
 ## Remaining release gates
 

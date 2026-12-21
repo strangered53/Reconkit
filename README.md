@@ -27,7 +27,7 @@ For each target, add the approval reference, owner, and expiry date under the op
 
 ## Run
 
-Requires Python 3.10 or newer. Kali and other Debian-based systems protect system Python packages, so create and use a project virtual environment before installing dependencies:
+Requires Python 3.11 or newer. Kali and other Debian-based systems protect system Python packages, so create and use a project virtual environment before installing dependencies:
 
 ```bash
 python3 -m venv .venv
@@ -39,7 +39,7 @@ If `python3 -m venv` is unavailable, install your distribution's `python3-venv` 
 
 For an editable packaged installation, install the runtime and build locks first, then run `python -m pip install --no-build-isolation --no-deps -e .`.
 
-`requirements.txt` pins dnspython separately for Python 3.10 and Python 3.11 or newer. `pyproject.toml` contains package metadata and a `reconkit` console entry point. The implementation is split into `reconkit_core/config.py`, `models.py`, `network.py`, `fingerprint.py`, `discovery.py`, `ports.py`, and `reporters.py`.
+`requirements.txt` pins dnspython 2.9.2, and `pyproject.toml` declares Python 3.11 or newer with a `reconkit` console entry point. The implementation is split into `reconkit_core/config.py`, `models.py`, `network.py`, `fingerprint.py`, `discovery.py`, `ports.py`, and `reporters.py`.
 
 Runtime and build dependencies are pinned with artifact hashes in `requirements.lock` and `requirements-build.lock`. Development tools are version-pinned in `requirements-dev.txt` for Ruff linting and dependency auditing. The project is proprietary and all rights are reserved; no public reuse license is granted.
 
@@ -57,7 +57,7 @@ Run the offline unit suite with:
 python -m unittest discover -s tests -v
 ```
 
-GitHub Actions runs the suite and lint checks on Python 3.10, 3.12, and 3.14, then audits runtime dependencies. Reports include the tool version, current commit when available, resolved addresses, a SHA-256 hash of the exact scope file, and any supplied authorization metadata. On POSIX systems report files are atomically written with owner-only permissions. Output paths cannot overwrite source or scope files.
+GitHub Actions runs the suite and lint checks on Python 3.11, 3.12, and 3.14, then audits runtime dependencies. Reports include the tool version, current commit when available, resolved addresses, a SHA-256 hash of the exact scope file, and any supplied authorization metadata. On POSIX systems report files are atomically written with owner-only permissions. Output paths cannot overwrite source or scope files.
 
 Standalone local code-review utilities are available in [the `vuln_finder` folder](../vuln_finder/README.md) on the Desktop. They scan source files for likely secrets and risky coding patterns without running the code or uploading it.
 
