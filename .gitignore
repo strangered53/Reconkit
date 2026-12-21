@@ -1,5 +1,6 @@
 __pycache__/
 *.py[cod]
+.ruff_cache/
 .venv/
 venv/
 
@@ -10,3 +11,8 @@ scope.*.local.json
 reconkit-report.*
 report.*
 results.json
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/

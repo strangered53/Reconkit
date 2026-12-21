@@ -4,6 +4,11 @@
   "targets": [
     "example.org"
   ],
+  "authorization": {
+    "reference": "REPLACE-WITH-APPROVAL-ID",
+    "owner": "REPLACE-WITH-SCOPE-OWNER",
+    "expires": "2027-12-31"
+  },
   "ports": [
     80,
     443,
