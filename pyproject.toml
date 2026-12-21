@@ -11,8 +11,7 @@ license = "LicenseRef-Proprietary"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
-  "dnspython==2.8.0; python_version < '3.11'",
-  "dnspython==2.9.2; python_version >= '3.11'",
+  "dnspython==2.9.2",
 ]
 
 [project.optional-dependencies]
